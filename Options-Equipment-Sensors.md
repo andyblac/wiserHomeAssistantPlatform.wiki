@@ -2,7 +2,7 @@
 
 Open **Configure → Equipment sensors** to choose whether detailed equipment-data sensors are exposed. This menu appears when compatible equipment is reported, or when the option is already enabled.
 
-![Equipment sensors form with the detailed data sensor switch](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-equipment.png)
+![Equipment sensors form with the detailed data sensor switch](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-equipment.png)
 
 ## Enable equipment data sensors
 

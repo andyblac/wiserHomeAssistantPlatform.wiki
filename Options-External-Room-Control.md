@@ -15,7 +15,7 @@ The menus save assignments for the selected Wiser hub. Saving non-empty assignme
 
 ## External climate devices
 
-![Wiser room rows with assigned external climate entities and Add entity controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-external-climates.png)
+![Wiser room rows with assigned external climate entities and Add entity controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-external-climates.png)
 
 Each row is a Wiser room. Its selector lists compatible external climates from the **Home Assistant area with the same name as that Wiser room**.
 
@@ -39,7 +39,7 @@ If the picker is empty, check the area name, entity area/device area, enabled en
 
 This route is for a Wiser TRV room **without a native Wiser Room Thermostat or Wiser temperature/humidity sensor**. It uses an external measurement to trigger integration-owned Wiser boosts when the room is too cold for its schedule.
 
-![Eligible room temperature-sensor selector and feedback tolerance, boost calculation and stale-timeout settings](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-temperature-feedback.png)
+![Eligible room temperature-sensor selector and feedback tolerance, boost calculation and stale-timeout settings](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-temperature-feedback.png)
 
 The screenshot uses an eligible test room with no sensor selected. Its values show the form, not a prescribed configuration for your heating.
 

@@ -2,7 +2,7 @@
 
 Open **Configure → Tariffs** to set a currency label for the selected hub's tariff data. [Open integration options](Configuration-Options#open-the-options).
 
-![Tariffs form with the optional three-letter currency override](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-tariffs.png)
+![Tariffs form with the optional three-letter currency override](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-tariffs.png)
 
 ## Currency override
 

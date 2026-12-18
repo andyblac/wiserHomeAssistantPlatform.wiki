@@ -2,7 +2,7 @@
 
 Control your heating, manage schedules and explore your Wiser system from Home Assistant. The integration connects locally to Drayton Wiser hubs and compatible Schneider Electric Wiser systems. Available heating, hot water, lighting, shutter and appliance features depend on your hub and devices.
 
-![Wiser Controls panel with room temperatures, modes, hot water and appliance controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-controls.png)
+![Wiser Controls panel with room temperatures, modes, hot water and appliance controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-controls.png)
 
 ## Start here
 

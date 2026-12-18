@@ -4,7 +4,7 @@
 
 Open **Configure → OpenTherm → Sensors**, then select a category. Only detected attributes are offered, so the options can differ by hub, boiler and firmware. Long forms scroll; screenshots show the visible portion.
 
-![OpenTherm sensor categories: Readings, Central heating, Hot water, Status and diagnostics](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-sensors.png)
+![OpenTherm sensor categories: Readings, Central heating, Hot water, Status and diagnostics](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-sensors.png)
 
 **A switch in these forms chooses whether to expose an entity.** Turning on “Hot water enabled” here exposes that reported flag; it does not itself enable hot water at the boiler. Use the resulting control entity or supported action for an actual write.
 
@@ -12,7 +12,7 @@ Select the entities you need and **Submit** that category. Other categories' cho
 
 ## Readings
 
-![OpenTherm measurement toggles including flow/return, pressure, Delta-T, output and modulation](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-readings.png)
+![OpenTherm measurement toggles including flow/return, pressure, Delta-T, output and modulation](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-readings.png)
 
 | Option | What the resulting reading means |
 | --- | --- |
@@ -33,7 +33,7 @@ Selecting **Delta-T** also enables its flow/return sources. Selecting **Estimate
 
 ## Central heating
 
-![Central-heating parameter and capability exposure switches](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-central-heating.png)
+![Central-heating parameter and capability exposure switches](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-central-heating.png)
 
 | Option | Meaning |
 | --- | --- |
@@ -54,7 +54,7 @@ Boiler water-flow setpoints and room-air targets are different temperatures. Rea
 
 ## Hot water
 
-![Hot-water setpoint, limit, capability and enabled-state exposure switches](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-hot-water-sensors.png)
+![Hot-water setpoint, limit, capability and enabled-state exposure switches](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-hot-water-sensors.png)
 
 | Option | Meaning |
 | --- | --- |
@@ -70,7 +70,7 @@ These are entity selections. The separate **[Hot water control](Options-OpenTher
 
 ## Status and diagnostics
 
-![OpenTherm status options for faults, activity, connection, flame statistics and processor information](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-status.png)
+![OpenTherm status options for faults, activity, connection, flame statistics and processor information](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-status.png)
 
 | Option | Meaning |
 | --- | --- |

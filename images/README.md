@@ -8,7 +8,7 @@ Captured on 18 December 2026 from a real Home Assistant 2026.12.2 installation w
 
 Original captures were 3062 × 2460 pixels. These PNG files are content crops at the original pixel resolution; none is enlarged. Browser chrome, unrelated sidebar details and account navigation are excluded. Heating examples use Passive Mode's Temperature limiter strategy and therefore show paired targets. No heating targets, modes, hub schedules or notification rules were changed to stage these images.
 
-The technical integration wiki publishes images from `https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/`. Keep that URL and the image filenames in sync when replacing a capture. Crop out credentials, network details and unrelated personal data before publishing new images. Keep older interface examples on Legacy-Screenshots rather than mixing them into current guides.
+The technical integration wiki publishes images from `https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/`. Keep that URL and the image filenames in sync when replacing a capture. Crop out credentials, network details and unrelated personal data before publishing new images. Keep older interface examples on Legacy-Screenshots rather than mixing them into current guides.
 
 ## Panel how-to additions
 

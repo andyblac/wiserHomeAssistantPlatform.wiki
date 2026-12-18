@@ -2,7 +2,7 @@
 
 Open **Configure → Connection Security** to choose how Home Assistant verifies the hub's HTTPS connection. The menu appears for compatible Gen 2 hubs/firmware, and remains available for a hub already configured to require verified HTTPS. [Open integration options](Configuration-Options#open-the-options).
 
-![Connection Security form with verified HTTPS and certificate fingerprint fields](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-security.png)
+![Connection Security form with verified HTTPS and certificate fingerprint fields](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-security.png)
 
 The fingerprint field is blank in this screenshot for illustration. Use your hub's verified fingerprint where required; do not copy a fingerprint from another installation.
 

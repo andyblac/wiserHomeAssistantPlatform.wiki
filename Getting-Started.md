@@ -12,7 +12,7 @@ You can configure more than one hub. Choose the intended hub when a card or pane
 
 Select **Wiser**, then **Controls**. The panel groups the supported controls for your system. Empty device categories are hidden.
 
-![Controls overview showing Wiser heating rooms, hot water and a smart plug](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-controls.png)
+![Controls overview showing Wiser heating rooms, hot water and a smart plug](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-controls.png)
 
 A room shows its measured temperature and target, with mode and other controls where supported. Select its name or main icon for more information. In this example, rooms use Passive Mode and display lower and upper limits; ordinary rooms have one target.
 
@@ -31,7 +31,7 @@ The exact buttons depend on the entity, hub capabilities and card settings. Bulk
 
 Open the **Schedules** tab and switch to **Overview** to find a room or device and its assigned schedule. Open it to see the weekly timeline.
 
-![Weekly Lounge schedule with time periods and Passive Mode temperature limits](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
+![Weekly Lounge schedule with time periods and Passive Mode temperature limits](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
 
 Viewing a schedule does not change your heating. To edit, use the pencil and save when finished. Editing a shared schedule affects every device assigned to it. See [the schedule walkthrough](Schedules-Panel).
 

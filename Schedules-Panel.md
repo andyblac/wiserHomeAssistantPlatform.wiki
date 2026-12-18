@@ -10,7 +10,7 @@ You can browse as a standard user. Creating, editing, deleting and assigning sch
 
 Choose **Schedules** in the panel toolbar. Schedules are grouped into Heating, Hot water, Lighting, Shutters and On/Off. Each tile shows a name, ID and assignment count. A schedule with **0 assigned** is stored but is not currently assigned to a device.
 
-![Schedules panel with schedule names, types and assignment counts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules-list.png)
+![Schedules panel with schedule names, types and assignment counts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules-list.png)
 
 Select a tile to open its timeline. If you know the room rather than the schedule name, choose **Overview**, then select that room/device. Its tile shows the current assignment. Tap the small details icon to expand its additional information; opening the room shows its weekly schedule.
 
@@ -18,7 +18,7 @@ Select a tile to open its timeline. If you know the room rather than the schedul
 
 The seven rows are Monday to Sunday; the horizontal axis is time of day. Each coloured block is a period with a programmed temperature, level or On/Off state. The assigned-room chips above the timeline show which devices share that schedule.
 
-![Lounge Winter schedule with its assigned room and seven-day timeline](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules-assignments.png)
+![Lounge Winter schedule with its assigned room and seven-day timeline](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules-assignments.png)
 
 This example uses Passive Mode's Temperature limiter strategy, so a period shows two limits, such as **18°C–22°C**. Ordinary heating schedules show a single temperature. The timeline describes the programmed routine; the current room temperature and whether heating is running are separate live readings.
 
@@ -32,7 +32,7 @@ This example uses Passive Mode's Temperature limiter strategy, so a period shows
 4. Adjust the setting in **Selected period**. Heating uses temperature controls, lighting and shutters use a level, and On/Off schedules use state buttons.
 5. Review the other days and the assigned devices, then select **Save** at the bottom. Use **Cancel**, or the toolbar Back button while editing, to discard the draft.
 
-![Schedule editing with a selected Monday period, boundary handles, Passive Mode controls and copy-day buttons](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules-edit.png)
+![Schedule editing with a selected Monday period, boundary handles, Passive Mode controls and copy-day buttons](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules-edit.png)
 
 In this example, Monday's 07:00–18:00 period is selected. The temperature controls belong to that period. Passive Mode controls appear only where supported. [Understand Passive Mode strategies and limits](In-Built-Automations#passive-mode).
 
@@ -61,7 +61,7 @@ Use this when several rooms should follow the same routine.
 3. To remove an assignment, use the cross beside that device's chip.
 4. Review the chips and select **Save** below the timeline to apply the assignment changes. Some frontend versions label this action **Apply assignments**.
 
-![Compatible rooms offered by the schedule assignment Add picker](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules-picker.png)
+![Compatible rooms offered by the schedule assignment Add picker](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules-picker.png)
 
 Changing assignments does not delete the schedule. If a room already follows another schedule, assigning this one changes the routine it follows.
 
@@ -74,7 +74,7 @@ From **Overview**, you can instead open one room, select a compatible entry unde
 3. Select **Save** to create the schedule, then open/edit its periods and save the finished routine.
 4. Assign it to the intended rooms/devices.
 
-![New-schedule form with Heating, On/off, Lights and Shutters types and a name field](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules-create.png)
+![New-schedule form with Heating, On/off, Lights and Shutters types and a name field](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules-create.png)
 
 Creating a schedule from a room/device offers its compatible types and can automatically assign the new schedule to that device before opening the editor. Use the global Schedules view when you want to create a routine before choosing its assignments.
 

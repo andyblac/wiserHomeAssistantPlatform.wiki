@@ -66,7 +66,7 @@ The hub secret is used for local authentication.
 
 Select **Configure** for the connected hub to see the available sections. This example includes OpenTherm and equipment options; your menu depends on the hub.
 
-![Wiser integration options menu](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/configuration-menu.png)
+![Wiser integration options menu](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/configuration-menu.png)
 
 ## What next?
 

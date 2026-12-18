@@ -20,7 +20,7 @@ If Wiser is missing, enable **Show Wiser in sidebar** in your hub's [UI options]
 
 Use this tab for everyday room and device control. The **Overview** brings supported heating, hot water and other device categories together. Use **Devices** for the device-oriented view. Controls and bulk actions vary with the devices your hub exposes.
 
-![Wiser Controls sidebar panel showing the heating, hot water and appliances overview](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-controls.png)
+![Wiser Controls sidebar panel showing the heating, hot water and appliances overview](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-controls.png)
 
 - Select a room's name or main icon to open its Home Assistant details.
 - Use its mode and temperature controls for heating adjustments.
@@ -35,7 +35,7 @@ The screenshot's paired targets come from [Passive Mode](In-Built-Automations#pa
 
 Use **Schedules** to browse schedules by type, or **Overview** to start from a room or device. The Overview shows each device's assignment; open one to see its weekly timeline. The interface supports creating, copying, assigning and editing compatible schedules.
 
-![Schedules panel in Overview mode, grouped into heating, hot water and on/off devices](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules.png)
+![Schedules panel in Overview mode, grouped into heating, hot water and on/off devices](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules.png)
 
 Read [Schedules](Schedules) before editing shared schedules or working with Home Assistant-managed Passive Mode and OpenTherm schedules. Schedule edits and assignments require an administrator.
 
@@ -47,7 +47,7 @@ The **Tariffs** button opens read-only tariff views when supported data is avail
 
 Explore how your Wiser devices connect to the hub and repeaters. The map supports zoom, fit-to-view, rearranging nodes and device details. Area grouping and layout options help keep a larger installation readable.
 
-![Wiser Zigbee sidebar map with area groups, device artwork and coloured network links](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-zigbee.png)
+![Wiser Zigbee sidebar map with area groups, device artwork and coloured network links](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee.png)
 
 Select a device for its Zigbee details; long-press opens More Info. Use **Save layout** to retain a layout where supported. Signal colours and links reflect the information reported by the hub, so a missing link does not by itself prove that a device is offline. The optional Home Assistant-to-hub link represents the hub's Wi-Fi connection, not a Zigbee link.
 
@@ -59,7 +59,7 @@ For detailed map controls, see the [Zigbee card documentation](https://github.co
 
 See your hub model and firmware, room/device counts, availability and diagnostic summaries. Search for a hub sensor or control, use supported live controls, and inspect 24-hour charts for available readings.
 
-![Wiser Hub panel with hub summary and six recent OpenTherm history charts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-hub.png)
+![Wiser Hub panel with hub summary and six recent OpenTherm history charts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-hub.png)
 
 The example hub uses OpenTherm. Your charts and sections depend on enabled entities and boiler capabilities; you do not need OpenTherm to use the Hub panel. **Download diagnostics** provides a file for troubleshooting. [How to report a problem](Diagnostic-Output).
 
@@ -69,7 +69,7 @@ The example hub uses OpenTherm. Your charts and sections depend on enabled entit
 
 Manage supported notifications and automations stored on the Wiser hub. These are separate from Home Assistant notifications and automations.
 
-![Wiser Notifications Equipment tab showing unconfigured under-power and over-power alerts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-notifications.png)
+![Wiser Notifications Equipment tab showing unconfigured under-power and over-power alerts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-notifications.png)
 
 On compatible equipment, administrators can configure power thresholds and durations, manage supported device notification toggles, and enable, disable or delete native Wiser automations. Categories appear only where supported. The example shows the form before creating an alert; the values shown are not recommendations for your appliances.
 

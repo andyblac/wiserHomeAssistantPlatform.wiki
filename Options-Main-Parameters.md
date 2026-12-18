@@ -4,7 +4,7 @@
 
 Open your hub's **Configure → Main Parameters** to change its local connection, polling and default heating/hot-water behaviour. [How to open integration options](Configuration-Options#open-the-options).
 
-![Main Parameters form with address, polling interval, boost defaults and setpoint behaviour](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-main.png)
+![Main Parameters form with address, polling interval, boost defaults and setpoint behaviour](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-main.png)
 
 The address **192.0.2.10** is a documentation example. Enter your own hub's address. The form was closed without submitting this example address.
 

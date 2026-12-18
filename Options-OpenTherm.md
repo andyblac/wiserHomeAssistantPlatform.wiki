@@ -4,13 +4,13 @@
 
 Open **Configure → OpenTherm** on a compatible hub/boiler. The menu offers **Command retries**, optional **Hot water control**, and **Sensors**. Availability depends on what the hub and boiler report.
 
-![OpenTherm menu with retries, hot-water control and sensor categories](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-menu.png)
+![OpenTherm menu with retries, hot-water control and sensor categories](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-menu.png)
 
 **[Sensor-by-sensor explanation](Options-OpenTherm-Sensors)** covers the entity toggles. This page explains retry behaviour and the hot-water controller/presets.
 
 ## Command retries
 
-![Command retries form selecting the number of additional attempts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-retries.png)
+![Command retries form selecting the number of additional attempts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-retries.png)
 
 Choose how many **additional attempts** are allowed when the reported OpenTherm setpoint does not match a write. The allowed range is **0–5**, with a default of **1**. The screenshot shows this installation's saved value of 2, not the default.
 
@@ -26,7 +26,7 @@ Choose **Submit** to apply this setting. It is handled without a full integratio
 
 This optional controller sets the boiler's **domestic-hot-water temperature through OpenTherm**. It is separate from the [tank-sensor hot-water relay automation](Options-Automation-Parameters#hot-water-climate-control).
 
-![OpenTherm hot-water control form with manual temperature, optional sensor and presets](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-hot-water.png)
+![OpenTherm hot-water control form with manual temperature, optional sensor and presets](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-hot-water.png)
 
 | Option | What it does |
 | --- | --- |
@@ -51,7 +51,7 @@ Enabling the feature creates **OpenTherm Hot Water** in the [Schedules panel](Sc
 
 Open **Presets** in the hot-water form. The list shows names, temperatures and a duration where timed.
 
-![Hot-water preset list with named temperatures, timed boosts and reorder handles](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-presets.png)
+![Hot-water preset list with named temperatures, timed boosts and reorder handles](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-presets.png)
 
 1. Choose **Add** for a new preset or **Edit** beside an existing one.
 2. Set its fields, then **Save** the preset back into the list.
@@ -61,7 +61,7 @@ Open **Presets** in the hot-water form. The list shows names, temperatures and a
 
 The preset editor and list are intermediate drafts. Their Save/Apply buttons do not replace the outer Submit step. Cancel at the appropriate level to discard its draft.
 
-![Single hot-water preset editor with name, icon, temperature and duration](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-opentherm-preset-edit.png)
+![Single hot-water preset editor with name, icon, temperature and duration](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-preset-edit.png)
 
 | Preset field | What it does |
 | --- | --- |

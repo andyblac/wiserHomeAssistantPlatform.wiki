@@ -6,7 +6,7 @@ Open **Wiser → Notifications** to manage supported alerts and automations stor
 
 This panel works with **native Wiser notifications and automations**. Home Assistant's notification drawer and automations are managed separately. Changing a rule here changes the Wiser hub's rule.
 
-![Equipment notifications with separate under-power and over-power forms](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-notifications.png)
+![Equipment notifications with separate under-power and over-power forms](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-notifications.png)
 
 An administrator account is required to make changes. Categories and controls depend on the hub, devices and installed backend/frontend versions. A hub with no compatible rules or equipment can show an empty view.
 
@@ -78,7 +78,7 @@ The panel manages supported existing rules; it is not the Home Assistant automat
 3. Select a category and drag its devices into your preferred order.
 4. Select **Save** to keep the layout, or **Cancel** to discard it.
 
-![Notifications panel layout settings with desktop columns and Equipment device order](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/notifications-panel-settings.png)
+![Notifications panel layout settings with desktop columns and Equipment device order](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/notifications-panel-settings.png)
 
 Layout settings affect how the panel is presented. They do not change power thresholds, enable rules or operate equipment. Preferences are saved per hub and are separate from the native rules themselves.
 

@@ -4,7 +4,7 @@
 
 Open **Wiser → Hub** for a system summary, recent hub readings and live controls. The tab is named **Hubs** in these screenshots. With multiple hubs, use the hub tabs to select the one you want to inspect.
 
-![Hub panel summary and six recent sensor charts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-hub.png)
+![Hub panel summary and six recent sensor charts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-hub.png)
 
 This example uses OpenTherm. Your sections and readings depend on your hub, connected equipment and enabled entities; OpenTherm is not required to use this panel.
 
@@ -68,7 +68,7 @@ These controls apply immediately; there is no page-wide Save button. For example
 5. Drag a section's handle to change its order.
 6. Select **Save**, or **Cancel** to discard the draft.
 
-![Hub panel settings with an expanded group and individual entity visibility checkboxes](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-hub-settings.png)
+![Hub panel settings with an expanded group and individual entity visibility checkboxes](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-hub-settings.png)
 
 **Show entity IDs** adds identifiers below names when you need them for troubleshooting or automations. Hiding an entity here only removes it from this panel; it does not disable or delete it in Home Assistant.
 

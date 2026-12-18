@@ -9,7 +9,7 @@ For step-by-step editing, copying, assignments and screenshots, follow the **[Sc
 3. Open the schedule or device to see the weekly timeline. Check its name and assignments before making changes.
 4. Select the **pencil** to edit periods, then **Save** when finished. Use Cancel to discard an editing draft.
 
-![Wiser weekly schedule timeline and editing toolbar](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
+![Wiser weekly schedule timeline and editing toolbar](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
 
 **Shared schedules:** editing one changes its times for every room/device assigned to it. Make a copy first if you want a separate routine for one room.
 

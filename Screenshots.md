@@ -10,37 +10,37 @@ Screenshots show a dark theme and one installation's available devices. Heating 
 
 Room temperatures, operating modes, next changes and supported device controls. [Panel walkthrough](Wiser-Panel#controls).
 
-![Wiser Controls sidebar panel](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-controls.png)
+![Wiser Controls sidebar panel](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-controls.png)
 
 ### Schedules overview
 
 Start from the room or device and open its assigned weekly schedule. [Schedule walkthrough](Schedules#use-the-schedules-interface).
 
-![Wiser Schedules panel in device Overview mode](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedules.png)
+![Wiser Schedules panel in device Overview mode](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedules.png)
 
 ### Weekly schedule
 
 A room's seven-day timeline, with its schedule chooser and editing toolbar.
 
-![Weekly Wiser room schedule with Passive Mode target limits](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
+![Weekly Wiser room schedule with Passive Mode target limits](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-schedule-week.png)
 
 ### Zigbee
 
 Network links, area groups and device artwork. [Using the map](Wiser-Panel#zigbee).
 
-![Wiser Zigbee sidebar network map](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-zigbee.png)
+![Wiser Zigbee sidebar network map](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee.png)
 
 ### Hub
 
 Hub status and recent sensor history; this example includes OpenTherm readings. [Hub panel](Wiser-Panel#hub).
 
-![Wiser Hub summary and 24-hour charts](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-hub.png)
+![Wiser Hub summary and 24-hour charts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-hub.png)
 
 ### Notifications
 
 Supported native Wiser notification settings. [Notifications panel](Wiser-Panel#notifications).
 
-![Wiser Notifications Equipment tab](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-notifications.png)
+![Wiser Notifications Equipment tab](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-notifications.png)
 
 ## Configuration
 
@@ -48,13 +48,13 @@ Supported native Wiser notification settings. [Notifications panel](Wiser-Panel#
 
 Choose a section for the selected hub. [Configuration guide](Configuration-Options).
 
-![Wiser configuration sections](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/configuration-menu.png)
+![Wiser configuration sections](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/configuration-menu.png)
 
 ### UI options
 
 Sidebar visibility, card loading, native climate controls and shared artwork preferences.
 
-![Wiser UI options](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-ui-options.png)
+![Wiser UI options](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-ui-options.png)
 
 ## Panel how-to screenshots
 
@@ -76,18 +76,18 @@ These views were built in a separate `wiser-wiki` dashboard. [Build your own](Da
 
 ### Native Thermostat cards
 
-![Native Home Assistant Thermostat cards with Wiser climate controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-thermostats.png)
+![Native Home Assistant Thermostat cards with Wiser climate controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-thermostats.png)
 
 ### Controls Card
 
-![Wiser Controls Card with three room controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-controls.png)
+![Wiser Controls Card with three room controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-controls.png)
 
 ### Schedule Card
 
-![Wiser Schedule Card grouped by schedule type](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-schedules.png)
+![Wiser Schedule Card grouped by schedule type](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-schedules.png)
 
 ### Zigbee Card
 
-![Wiser Zigbee Card with a horizontal area-grouped layout](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-zigbee.png)
+![Wiser Zigbee Card with a horizontal area-grouped layout](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-zigbee.png)
 
 [Earlier interface screenshots](Legacy-Screenshots) are retained for older installations.

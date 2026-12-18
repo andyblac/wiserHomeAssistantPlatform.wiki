@@ -15,7 +15,7 @@ Use the visual editor to select entities and hubs. The example entity IDs below 
 
 Add Home Assistant's **Thermostat** card and select a Wiser **room heating** climate entity. Select the room rather than an individual radiator actuator when you want whole-room control.
 
-![Three native Thermostat cards with Wiser styling, room demand and Passive Mode target limits](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-thermostats.png)
+![Three native Thermostat cards with Wiser styling, room demand and Passive Mode target limits](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-thermostats.png)
 
 On Home Assistant 2026.7 or later, **Use Wiser climate controls** adds room demand, Passive Mode styling and boost countdowns to supported native Thermostat cards and More Info. It is enabled by default from Wiser 4.2.0b5 for hubs without a saved preference. The Thermostat editor also offers Bottom and responsive Inline control layouts.
 
@@ -33,7 +33,7 @@ The example rooms above use Passive Mode's Temperature limiter strategy. A room 
 
 Choose **Wiser Controls** in the card picker. It discovers supported Wiser entities; use its editor to choose hubs, device types, device order and controls. Start with a few rooms so the card stays easy to scan.
 
-![Wiser Controls dashboard card containing Lounge, Media Room and Office](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-controls.png)
+![Wiser Controls dashboard card containing Lounge, Media Room and Office](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-controls.png)
 
 ```yaml
 type: custom:wiser-controls-card
@@ -53,7 +53,7 @@ For the full editor and configuration options, see the [Controls Card wiki](http
 
 Choose **Wiser Schedule Card** and select your hub in its editor. Use **Schedules** to browse saved schedules and **Overview** to browse room and device assignments.
 
-![Wiser Schedule dashboard card with schedules grouped by type](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-schedules.png)
+![Wiser Schedule dashboard card with schedules grouped by type](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-schedules.png)
 
 ```yaml
 type: custom:wiser-schedule-card
@@ -67,7 +67,7 @@ Replace `your_hub_name` with the exact hub selected in the editor. Schedule view
 
 Choose **Wiser Zigbee Card**, select your hub, and choose a layout. Each card shows one hub. Grouping by Home Assistant area can make a larger network easier to navigate.
 
-![Wiser Zigbee dashboard card with a horizontal network grouped by room](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/dashboard-zigbee.png)
+![Wiser Zigbee dashboard card with a horizontal network grouped by room](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-zigbee.png)
 
 ```yaml
 type: custom:wiser-zigbee-card

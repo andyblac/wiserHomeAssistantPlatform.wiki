@@ -4,7 +4,7 @@
 
 Open **Wiser → Controls** for everyday heating, hot water and supported device control. Start with **Overview** for quick adjustments, or **Devices** to inspect one room/device in detail. With multiple hubs, select the intended hub.
 
-![Controls overview with room heating, hot water and appliances](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-controls.png)
+![Controls overview with room heating, hot water and appliances](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-controls.png)
 
 Available controls depend on your devices, permissions and saved panel settings. Temperature, mode, toggle and bulk-action buttons control live devices when used; there is no separate Save step for everyday controls.
 
@@ -45,13 +45,13 @@ If your chosen layout hides a control, open the room's More Info or use the devi
 3. Select the device's name to open its detail page.
 4. Use **Back to devices** when finished.
 
-![Controls Devices view with device-category tabs and heating rooms](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/controls-panel-devices.png)
+![Controls Devices view with device-category tabs and heating rooms](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-devices.png)
 
 Devices can include rooms hidden from your compact Overview. In Overview, a room's usual More Info interaction opens Home Assistant's dialog. In Devices, that interaction opens the panel's dedicated detail page.
 
 ### Device detail tabs
 
-![Lounge device detail page with product artwork and room heating controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/controls-panel-room.png)
+![Lounge device detail page with product artwork and room heating controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-room.png)
 
 | Tab | Use it for |
 | --- | --- |
@@ -63,7 +63,7 @@ Devices can include rooms hidden from your compact Overview. In Overview, a room
 
 The status tab is the second tab, immediately beside Heat in the example. Its label can vary with the installed frontend/localisation. The product picture represents the device category; readings come from the live entities.
 
-![Room status view with live heating flags, associated readings and next schedule information](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/controls-panel-states.png)
+![Room status view with live heating flags, associated readings and next schedule information](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-states.png)
 
 Use the status view to check whether a boost or override is active, whether Passive Mode is enabled, and which schedule is assigned. The Activity tab can be empty when no matching events were recorded. Missing or disabled related sensors can limit the information shown.
 

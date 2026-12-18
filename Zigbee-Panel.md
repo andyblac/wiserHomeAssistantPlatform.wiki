@@ -4,7 +4,7 @@
 
 Open **Wiser → Zigbee** to see the network reported by your Wiser hub. Use the map to inspect devices, identify repeaters and investigate connectivity. With multiple hubs, select the intended hub's tab; each has its own map and saved layout.
 
-![Wiser Zigbee map grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-zigbee.png)
+![Wiser Zigbee map grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee.png)
 
 ## Find and inspect a device
 
@@ -13,7 +13,7 @@ Open **Wiser → Zigbee** to see the network reported by your Wiser hub. Use the
 3. Click or tap it once. A short delay distinguishes a single tap from a double-click.
 4. Read its detail panel, then select **Close** when finished.
 
-![Selected smart plug with Zigbee node, parent, channel and connection-quality details](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-zigbee-device-details.png)
+![Selected smart plug with Zigbee node, parent, channel and connection-quality details](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee-device-details.png)
 
 Depending on the hub and enabled signal sensors, details include the device type, node ID, parent ID, channel, signal category, RSSI, LQI and reported connections. Not every device supplies every measurement.
 
@@ -58,7 +58,7 @@ Select **Magnifying glass** for a lens that follows a mouse or pen without chang
 
 Open the shared header's **Settings** cog as an administrator.
 
-![Zigbee panel settings for orientation, area grouping, status colours, theme and detail display](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/panel-zigbee-settings.png)
+![Zigbee panel settings for orientation, area grouping, status colours, theme and detail display](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee-settings.png)
 
 - **Network view:** choose Horizontal, Vertical or Pie.
 - **Group:** choose None or Home Assistant Area.

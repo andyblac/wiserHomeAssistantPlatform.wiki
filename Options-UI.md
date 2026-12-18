@@ -2,7 +2,7 @@
 
 Open **Configure → UI options** to change naming and frontend loading for the selected hub. These options are separate from the settings cog inside each [Wiser panel](Wiser-Panel#make-the-panel-your-own).
 
-![UI options for naming, sidebar panels, dashboard resources, climate controls and image pre-caching](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-ui-options.png)
+![UI options for naming, sidebar panels, dashboard resources, climate controls and image pre-caching](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-ui-options.png)
 
 ## Legacy naming
 

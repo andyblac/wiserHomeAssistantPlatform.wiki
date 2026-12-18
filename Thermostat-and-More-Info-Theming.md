@@ -24,25 +24,25 @@ These high-resolution captures show the current interface on Home Assistant 2026
 
 With Wiser climate controls disabled, the native card shows Home Assistant's temperature controls and the mode feature configured on the card.
 
-![Standard Home Assistant Thermostat card](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/theming-thermostat-standard.png)
+![Standard Home Assistant Thermostat card](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-thermostat-standard.png)
 
 ### Standard More Info
 
 Open **Show more information** on the Thermostat card, or open the climate entity from an Entities card. The standard dialog provides temperature, mode and preset controls without Wiser's added demand/status line.
 
-![Standard Home Assistant climate More Info dialog](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/theming-more-info-standard.png)
+![Standard Home Assistant climate More Info dialog](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-more-info-standard.png)
 
 ### Thermostat card with Wiser climate controls
 
 The native card gains Wiser's demand/Passive Mode status and associated colours. Here, **Temperature limiter · 0%** identifies the strategy and room demand. The Thermostat card editor also offers Bottom and responsive Inline layouts; see the [Dashboard guide](Dashboard-Guide#native-thermostat-cards).
 
-![Thermostat card with Wiser climate controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/theming-thermostat-wiser.png)
+![Thermostat card with Wiser climate controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-thermostat-wiser.png)
 
 ### More Info with Wiser climate controls
 
 More Info uses the same Wiser temperature styling and status information. Available controls depend on the room's capabilities and state. Boost countdowns appear when a boost is active.
 
-![Climate More Info with Wiser climate controls](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/theming-more-info-wiser.png)
+![Climate More Info with Wiser climate controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-more-info-wiser.png)
 
 ## Theme Wiser climate controls
 

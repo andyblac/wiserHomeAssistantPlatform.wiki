@@ -10,7 +10,7 @@ These built-in control features run in Home Assistant. Configure **External Room
 
 Passive Mode lets eligible rooms make use of heat requested by other rooms on the same heating channel. The hub-wide option enables the feature; each room has its own Passive Mode switch and, where applicable, strategy.
 
-![Expanded Passive Mode options with enablement, Away behaviour and temperature increment](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-passive-mode.png)
+![Expanded Passive Mode options with enablement, Away behaviour and temperature increment](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-passive-mode.png)
 
 | Option | Default | What it does |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ A boost temporarily suspends Passive Mode. Per-period settings and limits can al
 
 This is for **stored hot water controlled through the hub's hot-water relay**, using a temperature sensor on the tank. It creates a climate entity that controls the heating cycle. It is separate from [OpenTherm boiler hot-water setpoint control](Options-OpenTherm#hot-water-control).
 
-![Tank hot-water climate options with enablement, external sensor and cycle-mode choices](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-hot-water-climate.png)
+![Tank hot-water climate options with enablement, external sensor and cycle-mode choices](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-hot-water-climate.png)
 
 The example has the feature disabled. Select a real tank-temperature entity before enabling it; a placeholder such as `sensor.no_sensor` is not a working sensor.
 
@@ -63,7 +63,7 @@ Read [Hot Water Climate operating modes](In-Built-Automations#hot-water-climate)
 
 ## Additional sensors
 
-![Additional sensors section with a room selector for current scheduled temperatures](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-additional-sensors.png)
+![Additional sensors section with a room selector for current scheduled temperatures](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-additional-sensors.png)
 
 **Rooms without climate control** selects Wiser rooms for which a **current schedule temperature** sensor should be exposed even though they have no heating climate entity. Add the intended rooms and submit. The list contains eligible rooms from this hub; it can be empty.
 

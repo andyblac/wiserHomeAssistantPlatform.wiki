@@ -9,7 +9,7 @@ Use these guides to understand every section under a Wiser hub's **Configure** m
 3. Choose a section from the options menu.
 4. Review the fields, then use **Submit** to apply that form. Close with **X** to discard an unsaved draft.
 
-![Wiser integration menu with its eight configuration sections](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/configuration-menu.png)
+![Wiser integration menu with its eight configuration sections](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/configuration-menu.png)
 
 Most saved option changes reload the selected hub's integration automatically. Allow it to reconnect before checking entities. A full Home Assistant restart is normally unnecessary. Panel-only preferences/sidebar changes and command retries have lighter update paths.
 
@@ -79,7 +79,7 @@ Assign compatible climates from matching Home Assistant areas, or set up sensor-
 
 ## UI options
 
-![Integration UI options for naming, sidebar, card resources, climate controls and image pre-caching](https://raw.githubusercontent.com/wiki/asantaga/wiserHomeAssistantPlatform/images/options-ui-options.png)
+![Integration UI options for naming, sidebar, card resources, climate controls and image pre-caching](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-ui-options.png)
 
 Choose which frontends load and how Wiser names/presents devices. The guide explains the multi-hub rules for shared resources and the difference between UI styling and heating-control options.
 
