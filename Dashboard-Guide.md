@@ -27,7 +27,33 @@ features:
   - type: climate-hvac-modes
 ```
 
+The humidity reading at the top left appears when the room reports current humidity and **Show humidity** is enabled on the card.
+
 The example rooms above use Passive Mode's Temperature limiter strategy. A room without Passive Mode has a single target. Colours also depend on your theme and room state. See [thermostat theming](Thermostat-and-More-Info-Theming) for custom styling.
+
+### Thermostat appearance options
+
+With **Use Wiser climate controls** enabled for the room's hub, open **Edit dashboard → Edit card → Config** on a native Thermostat card. The editor adds these room-card options:
+
+| Option | Choices and behaviour | Default |
+| --- | --- | --- |
+| Show heating background glow | **Off** hides the existing radial glow; **Low** is subtle; **High** makes it stronger. It keeps the existing demand/activity-based colour and behaviour. | Low |
+| Show humidity | Show the room's current humidity at the top left when a valid reading is available. Turn off to hide it on this card. | On |
+| Features → Features position | **Bottom** stacks the configured features below the dial. **Inline** uses the available width and wraps when needed. | Bottom |
+
+![Thermostat card editor with heating glow intensity, humidity and live Lounge preview](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/thermostat-appearance-editor.png)
+
+These settings belong to **this dashboard card**. They do not change the room's heating settings or the separately opened More Info dialog. The humidity option cannot create a reading for a room that does not report one. Wiser's glow/humidity options apply to room heating, rather than the hot-water climate card.
+
+For example, add these keys to the same native Thermostat card configuration:
+
+```yaml
+features_position: bottom
+show_heating_glow: low
+show_humidity: true
+```
+
+Use `off`, `low` or `high` for `show_heating_glow` and `true`/`false` for `show_humidity`. Choose **Save** to keep an appearance change, or **Cancel** to discard the draft. To change glow **colour**, use the theme's `radial-glow-color`; the per-card option controls its intensity. [Theme variables and More Info](Thermostat-and-More-Info-Theming).
 
 ## Wiser Controls Card
 
@@ -48,6 +74,16 @@ entities:
 Omit `entities` to use automatic discovery. Bulk actions apply to eligible entities included in the card. Supported device categories include heating, hot water, shutters, lights and smart plugs, depending on your installation.
 
 For the full editor and configuration options, see the [Controls Card wiki](https://github.com/andyblac/wiser-controls-card/wiki).
+
+### Controls Card display settings
+
+Open **Edit dashboard → Edit card**, select the intended hub and device (or a device type in **Master** mode), then expand **Content**. The temperature and glow settings are shared with the sidebar Controls panel, but each dashboard card keeps its own saved configuration.
+
+![Controls Card Content editor with separate temperature visibility and focus options](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-card-content-editor.png)
+
+**Show temperature status** chooses **Current**, **Target**, **Both** or **None**. **Temperature status focus** chooses which reading is emphasised when both are shown. **Show heating background glow** offers **Off**, **Low** and **High** for heating rooms. These options change presentation; the separate temperature-adjustment features remain configured under **Features**.
+
+See [Controls display settings](Controls-Panel#temperature-and-glow-settings) for the choices, defaults and examples. Save through the dashboard card editor; use the sidebar cog for the panel's own settings.
 
 ## Wiser Schedule Card
 

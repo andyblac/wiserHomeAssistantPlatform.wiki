@@ -4,7 +4,7 @@ Captured on 18 December 2026 from a real Home Assistant 2026.12.2 installation w
 
 - `panel-*`: all five Wiser sidebar panels, plus a room's weekly schedule.
 - `dashboard-*`: four views created in the dedicated `wiser-wiki` dashboard.
-- `configuration-menu.png` and `ui-options.png`: configuration dialogs opened for capture and closed without saving.
+- `configuration-menu.png` and `options-ui-options.png`: configuration dialogs opened for capture and closed without saving.
 
 Original captures were 3062 × 2460 pixels. These PNG files are content crops at the original pixel resolution; none is enlarged. Browser chrome, unrelated sidebar details and account navigation are excluded. Heating examples use Passive Mode's Temperature limiter strategy and therefore show paired targets. No heating targets, modes, hub schedules or notification rules were changed to stage these images.
 
@@ -17,3 +17,7 @@ The `controls-panel-*`, `schedules-panel-*`, `zigbee-panel-*`, `panel-hub-settin
 ## Integration-option captures
 
 The `options-*` images show the Configure forms, including capability-dependent OpenTherm/equipment options from one hub and temperature-feedback eligibility from a separate TRV-only test hub. All dialogs were closed without submitting. The Main Parameters address was changed only in the unsaved draft to the documentation address `192.0.2.10`; the certificate field was cleared only in the unsaved screenshot draft. Their saved values were not replaced. Preset and sensor drafts were cancelled. Example temperatures, thresholds and saved retry values are not recommendations/defaults unless the accompanying text says so.
+
+## Thermostat and Controls appearance editors
+
+`thermostat-appearance-editor.png` shows the native Thermostat editor with Wiser climate controls 1.7.3-dev.14: per-card glow intensity and humidity. `controls-card-content-editor.png`, `controls-panel-settings.png` and `controls-panel-content-editor.png` show Wiser Controls 1.0.6-beta.4-dev.1, including separate temperature visibility/focus controls and glow intensity. The forms were inspected and cancelled without saving settings or operating devices. The existing card and panel overview examples are retained because their visual presentation is unchanged by these editor updates.

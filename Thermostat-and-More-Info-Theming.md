@@ -18,7 +18,7 @@ Wiser climate controls require **Home Assistant 2026.7 or later**. They are enab
 
 ## The four views
 
-These high-resolution captures show the current interface on Home Assistant 2026.12.2 with Wiser 4.2.0b5. Click an image to view it at full size. All four examples show the **same Lounge room**, in Auto with Passive Mode's Temperature limiter strategy, using the same theme and unchanged 18–22 °C targets. The measured temperature is 18.5 °C in each capture. Only **Use Wiser climate controls** was toggled for the comparison, then restored to enabled. The two targets come from that room's Passive Mode configuration, rather than from the theme.
+These high-resolution captures show the current interface on Home Assistant 2026.12.2 with Wiser 4.2.0b5. Click an image to view it at full size. All four examples show the **same Lounge room**, in Auto with Passive Mode's Temperature limiter strategy, using the same theme and unchanged 18–22 °C targets. The Wiser examples have been refreshed for the humidity display update; measured temperature and humidity can differ between captures. Only **Use Wiser climate controls** was toggled for the comparison, then restored to enabled. The two targets come from that room's Passive Mode configuration, rather than from the theme.
 
 ### Standard Thermostat card
 
@@ -34,7 +34,7 @@ Open **Show more information** on the Thermostat card, or open the climate entit
 
 ### Thermostat card with Wiser climate controls
 
-The native card gains Wiser's demand/Passive Mode status and associated colours. Here, **Temperature limiter · 0%** identifies the strategy and room demand. The Thermostat card editor also offers Bottom and responsive Inline layouts; see the [Dashboard guide](Dashboard-Guide#native-thermostat-cards).
+The native card gains Wiser's demand/Passive Mode status and associated colours. When the room reports humidity, its current humidity appears at the top left of the card. Here, **Temperature limiter · 0%** identifies the strategy and room demand. The Thermostat card editor also offers Bottom and responsive Inline layouts; see the [Dashboard guide](Dashboard-Guide#native-thermostat-cards).
 
 ![Thermostat card with Wiser climate controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-thermostat-wiser.png)
 
@@ -43,6 +43,14 @@ The native card gains Wiser's demand/Passive Mode status and associated colours.
 More Info uses the same Wiser temperature styling and status information. Available controls depend on the room's capabilities and state. Boost countdowns appear when a boost is active.
 
 ![Climate More Info with Wiser climate controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/theming-more-info-wiser.png)
+
+## Card appearance without a custom theme
+
+With Wiser climate controls enabled, the native Thermostat card editor now includes **Show heating background glow → Off / Low / High** (default **Low**) and **Show humidity** (default on when a reading is available). Open **Edit dashboard → Edit card → Config**. Under **Features**, choose Bottom or Inline placement.
+
+![Thermostat appearance editor with glow intensity and humidity options](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/thermostat-appearance-editor.png)
+
+These are per-card preferences; they do not change More Info or the room's operation. Use the glow option for intensity and the theme variable `radial-glow-color` for colour. You can keep Wiser climate controls enabled for both. [Full options and YAML example](Dashboard-Guide#thermostat-appearance-options).
 
 ## Theme Wiser climate controls
 
@@ -92,7 +100,7 @@ The following variables are read by the current Wiser climate controls module fo
 | `passive-auto-color` | Passive Auto slider and temperature-control mode colour | `var(--light-green-color)` |
 | `passive-heat-color` | Passive Heat slider and temperature-control mode colour | `var(--amber-color)` |
 | `slider-color` | Slider colour outside Passive Auto/Heat | `var(--disabled-color)` |
-| `radial-glow-color` | Glow colour when room demand is above zero | `var(--deep-orange-color)` |
+| `radial-glow-color` | Glow colour when room demand is above zero; the card's Off/Low/High option controls visibility/intensity | `var(--deep-orange-color)` |
 | `label-text-highlight-color` | Status label colour when room demand is above zero | `var(--deep-orange-color)` |
 | `thermostat-primary-text-color` | Base label/info text colour | `var(--primary-text-color)` |
 | `extra-info-text-color` | Wiser demand/Passive Mode status text colour | `var(--action-color)` |

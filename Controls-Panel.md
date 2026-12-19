@@ -94,10 +94,39 @@ Heating bulk actions do not include hot water or another device category. Disabl
 
 ## Choose what appears in Overview
 
-An administrator can open the shared header's **Settings** cog for the selected hub. Choose device types, devices per row and the devices to show. Use **Individual** to customise each device, or **Master** to use one configuration for each device type.
+An administrator can open the shared header's **Settings** cog for the selected hub. Choose its default **Overview / Devices** view and devices per row, then use the eye and arrow buttons to hide/reorder devices. Use **Individual** to customise each device, or **Master** to use one configuration for each device type.
+
+![Controls panel settings with default view, desktop columns, header controls and device selection](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-settings.png)
+
+**Devices per row — desktop/mobile** applies to the current screen size; desktop and mobile can have different values. **Header controls for administrators only** limits the section-wide action buttons to administrators. **Header control buttons** chooses **Icon only** or **Icon & text**. It does not change the permissions on individual entity controls.
 
 The editor's **Content**, **Secondary status**, **Interactions** and **Features** sections control the displayed readings and actions. Reordering or hiding a device changes the presentation; it does not disable the entity. Desktop and mobile panel layouts can use different device counts per row.
 
 Select **Save** to apply the panel layout or **Cancel** to discard the draft. These panel preferences are independent of a Controls Card on a dashboard. [Full editor reference](https://github.com/andyblac/wiser-controls-card/wiki/Visual-Editor).
+
+## Temperature and glow settings
+
+In the Controls panel's Settings cog, select the intended room (or **Heat** in Master mode) and expand **Content**. The same options appear in a dashboard **Wiser Controls Card** editor.
+
+![Controls panel Content settings with temperature visibility, focus, schedule, glow and state controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-content-editor.png)
+
+| Option | What it changes |
+| --- | --- |
+| Show temperature status: Current | Show the measured temperature in the header. |
+| Show temperature status: Target | Show the requested target, or the lower/upper limits for a Passive Mode room. |
+| Show temperature status: Both | Show both measured and target temperatures. This is the default. |
+| Show temperature status: None | Hide temperature readings from the header. |
+| Temperature status focus: Current / Target | Choose the larger/emphasised reading when **Both** is selected. Default **Current**. It does not decide which readings are visible. |
+| Show next schedule | Show the next scheduled period when the room has applicable schedule information. |
+| Show heating background glow: Off / Low / High | Hide the room background glow, show a subtle glow, or show a stronger glow while the room reports heating. Default **Off** for a new Controls configuration; existing saved settings can differ. |
+| Hide state / State content | Hide the state line, or choose which state/attribute values it contains. This is separate from temperature visibility and Secondary status. |
+
+For example, choose **Both + Target** to emphasise the target while retaining the measured temperature. Choose **Current** to show only the measurement; changing focus alone does not hide the target. With **None**, the configured minus/plus temperature controls can still remain visible under **Features**.
+
+The temperature choices also appear for supported temperature-based hot-water entities. Heating glow applies to heating rooms. They are presentation preferences: changing them does not change a target, mode, schedule or demand.
+
+**Wiser Controls Card and native Thermostat card settings are separate.** The native Thermostat card defaults to **Low** glow and has its own **Show humidity** switch; Controls defaults to **Off** glow and uses its Content/Secondary status choices. The integration's **Use Wiser climate controls** switch governs native Thermostat/More Info enhancements, not these Controls panel/card preferences.
+
+Use **Save** in the panel settings to apply the layout, or **Cancel** to discard it. A dashboard card is saved through its own editor. [Dashboard editor example](Dashboard-Guide#controls-card-display-settings).
 
 [Panel tour](Wiser-Panel) · [Schedules guide](Schedules-Panel) · [Dashboard guide](Dashboard-Guide) · [Troubleshooting](Troubleshooting)

@@ -36,7 +36,7 @@ Add Wiser demand, Passive Mode colours and supported boost countdowns to native 
 
 This preserves Home Assistant's native temperature handling, dialogs, history and settings. Turning it off changes the presentation for this hub; it does not disable Passive Mode or stop the room climate entities.
 
-The native Thermostat editor also offers Bottom and responsive Inline layouts. [Native thermostat examples](Dashboard-Guide#native-thermostat-cards) · [Theme colours](Thermostat-and-More-Info-Theming).
+The native Thermostat editor also offers **Show heating background glow** (Off / Low / High), **Show humidity**, and Bottom/responsive Inline feature layouts. These preferences are saved per card and do not change More Info or the Controls panel/card. [Card appearance options](Dashboard-Guide#thermostat-appearance-options). [Native thermostat examples](Dashboard-Guide#native-thermostat-cards) · [Theme colours](Thermostat-and-More-Info-Theming).
 
 ## Pre-cache resource images
 

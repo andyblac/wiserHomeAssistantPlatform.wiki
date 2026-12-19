@@ -91,3 +91,27 @@ These views were built in a separate `wiser-wiki` dashboard. [Build your own](Da
 ![Wiser Zigbee Card with a horizontal area-grouped layout](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-zigbee.png)
 
 [Earlier interface screenshots](Legacy-Screenshots) are retained for older installations.
+
+## Thermostat and Controls appearance settings
+
+The native Thermostat card and Wiser Controls panel/card have separate appearance preferences. These screenshots show the current editors; selected values reflect this installation's saved settings.
+
+### Native Thermostat card
+
+Glow intensity and humidity are per-card options when Wiser climate controls are enabled. [Options explained](Dashboard-Guide#thermostat-appearance-options).
+
+![Native Thermostat card appearance editor](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/thermostat-appearance-editor.png)
+
+### Controls dashboard card
+
+Content separates temperature visibility from focus, with independent schedule, glow and state choices. [Controls Card setup](Dashboard-Guide#controls-card-display-settings).
+
+![Controls Card Content editor](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-card-content-editor.png)
+
+### Controls sidebar panel
+
+The panel has its own hub settings and saved layout. [Panel display options](Controls-Panel#temperature-and-glow-settings).
+
+![Controls panel general settings](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-settings.png)
+
+![Controls panel Content editor](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/controls-panel-content-editor.png)
