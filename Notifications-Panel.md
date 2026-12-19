@@ -82,6 +82,24 @@ The panel manages supported existing rules; it is not the Home Assistant automat
 
 Layout settings affect how the panel is presented. They do not change power thresholds, enable rules or operate equipment. Preferences are saved per hub and are separate from the native rules themselves.
 
+## All Notifications panel settings
+
+The layout screenshot above shows the settings editor. Its complete set of options is:
+
+**Admin only** refers to configuration: **Yes** = administrator; **Panel** = administrator for panels, dashboard editor for cards; **Editor** = dashboard edit access; **No** = no extra admin restriction. Viewing and device permissions are separate.
+
+| Option name | Card | Panel | Admin only | Description |
+| --- | :---: | :---: | :---: | --- |
+| **Devices per row** | No | Yes | Yes | *Desktop.* Choose **1–4** cards across for larger screens. Default 2. The editor shows this field when opened at desktop size. |
+| **Devices per row** | No | Yes | Yes | *Mobile.* Choose **1–4** cards across for small screens. Default 1. Open settings at mobile size to change this separately; it does not overwrite desktop columns. |
+| **Category tabs** | No | Yes | No | Select the device category whose order you want to edit. Available categories depend on the hub's equipment and native rules. |
+| **Device drag handles** | No | Yes | Yes | Reorder devices within that category. Each category retains its own order; this does not change the hub's rule definitions. |
+| **Save / Cancel** | No | Yes | Yes | Save this hub's layout preferences, or discard the draft. It does not save an equipment alert's Power limit or Period. |
+
+The live rule options are explained separately above: [Power limit and Period](#create-an-equipment-alert), [Enabled/Disabled and Delete](#change-or-pause-an-existing-alert), [device notification switches](#device-notification-switches), and [automation activation/notifications](#work-with-native-wiser-automations). They operate hub rules rather than changing the layout.
+
+Notifications has no standalone dashboard card. [Shared panel header, import/export and tab settings](Panel-and-Card-Settings#shared-wiser-panel-header).
+
 ## If a change does not appear
 
 Check administrator access, the selected hub and any error message. Refresh to read the current hub configuration. Unsupported native notification types cannot be enabled by changing the panel's layout. For an older interface or missing backend capability, check [frontend and integration updates](Custom-Cards#install-and-update-frontends).

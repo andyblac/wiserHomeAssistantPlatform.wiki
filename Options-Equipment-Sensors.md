@@ -6,6 +6,12 @@ Open **Configure → Equipment sensors** to choose whether detailed equipment-da
 
 ## Enable equipment data sensors
 
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
+| --- | --- |
+| **Enable equipment data sensors** | Expose additional diagnostic sensors with detailed attributes for supported equipment. Default off. Ordinary power/energy entities remain independent. |
+
 Default **off**. Enable it to expose an additional diagnostic sensor containing detailed equipment attributes for supported smart plugs, PowerTags, heating actuators, EV chargers and other equipment reported by the hub.
 
 The available attributes depend on the device and its reported data. This is useful for troubleshooting, inspecting equipment telemetry or building a template that needs a particular attribute.

@@ -102,6 +102,10 @@ Importing preserves the destination schedule's identity and assignments. Review 
 
 Normal Wiser schedules run on the hub. Additional Passive Mode schedule settings and the optional **OpenTherm Hot Water** schedule are managed by Home Assistant and need it online. [How those schedules differ](Schedules#passive-mode-and-opentherm-schedules).
 
+## Configure the panel or card
+
+Open the Settings cog as an administrator to choose the starting view, Overview details, read-only/admin restrictions and all schedule colours. Dashboard cards also offer hub selection, border and background switches. **[Every Schedules setting explained, with panel and card screenshots →](Schedule-Settings)**.
+
 ## If a control is unavailable
 
 Check your administrator permissions, that you selected a period when editing, and whether the schedule has fixed rules such as hot water. Assignment controls are dimmed while editing periods; save or cancel the edit before changing assignments.

@@ -12,11 +12,13 @@ Passive Mode lets eligible rooms make use of heat requested by other rooms on th
 
 ![Expanded Passive Mode options with enablement, Away behaviour and temperature increment](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-passive-mode.png)
 
-| Option | Default | What it does |
-| --- | --- | --- |
-| Passive Mode | Off | Enable Passive Mode support for this hub. After enabling, choose the eligible rooms through their Passive Mode switches. |
-| Disable Passive Mode while Away Mode is active | Off | Suspend Passive Mode for rooms in Away Mode while Away is active. When off, Away alone does not disable the Passive Mode flag; other eligibility checks still apply. |
-| Temperature increment | 0.5°C | Increment used by the control logic. In Modulating, it helps adjust the Wiser target while another room is heating. Temperature limiter also uses it for the reopening threshold below the upper limit. |
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
+| --- | --- |
+| **Passive Mode** | **Default:** Off Enable Passive Mode support for this hub. After enabling, choose the eligible rooms through their Passive Mode switches. |
+| **Disable Passive Mode while Away Mode is active** | **Default:** Off Suspend Passive Mode for rooms in Away Mode while Away is active. When off, Away alone does not disable the Passive Mode flag; other eligibility checks still apply. |
+| **Temperature increment** | **Default:** 0.5°C Increment used by the control logic. In Modulating, it helps adjust the Wiser target while another room is heating. Temperature limiter also uses it for the reopening threshold below the upper limit. |
 
 The increment is not a temperature calibration offset and is not the same as the default boost increase. Increasing it changes the controller's behaviour. The form accepts **0.5–20°C** in 0.5°C steps; these are allowed inputs, not recommended operating values.
 
@@ -37,14 +39,14 @@ This is for **stored hot water controlled through the hub's hot-water relay**, u
 
 The example has the feature disabled. Select a real tank-temperature entity before enabling it; a placeholder such as `sensor.no_sensor` is not a working sensor.
 
-| Option | What it does |
+| Option name | Description |
 | --- | --- |
-| Enable the climate entity | Enable the tank-sensor automation and its climate entity. Default off. |
-| Enable experimental working mode | Use the alternate manual/return-from-boost behaviour described below. Default off. |
-| Hot Water Temperature Sensor | Select the temperature reading used for the tank's current temperature. |
-| Hot Water Auto Mode | Choose Continuous or Once for scheduled on-periods. Default Continuous. |
-| Hot Water Heat Mode | Choose Continuous or Once for manual heating. Default Continuous. |
-| Hot Water Boost Mode | Choose Continuous or Once during a boost. Default Continuous. |
+| **Enable the climate entity** | Enable the tank-sensor automation and its climate entity. Default off. |
+| **Enable experimental working mode** | Use the alternate manual/return-from-boost behaviour described below. Default off. |
+| **Hot Water Temperature Sensor** | Select the temperature reading used for the tank's current temperature. |
+| **Hot Water Auto Mode** | Choose Continuous or Once for scheduled on-periods. Default Continuous. |
+| **Hot Water Heat Mode** | Choose Continuous or Once for manual heating. Default Continuous. |
+| **Hot Water Boost Mode** | Choose Continuous or Once during a boost. Default Continuous. |
 
 The cycle choices mean:
 
@@ -62,6 +64,10 @@ In normal working mode, manual heating also uses a separate **Manual Heat** swit
 Read [Hot Water Climate operating modes](In-Built-Automations#hot-water-climate) before changing an existing setup's mode. This option changes control behaviour, rather than just the appearance of a card.
 
 ## Additional sensors
+
+| Option name | Description |
+| --- | --- |
+| **Rooms without climate control** | Select eligible rooms for an additional current-schedule-temperature sensor. This does not add climate control. |
 
 ![Additional sensors section with a room selector for current scheduled temperatures](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-additional-sensors.png)
 

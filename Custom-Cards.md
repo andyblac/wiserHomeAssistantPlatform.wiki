@@ -13,6 +13,8 @@ The integration provides a Wiser sidebar panel, three dashboard cards, and enhan
 
 **[Tour the sidebar panels](Wiser-Panel)** or **[add dashboard cards step by step](Dashboard-Guide)**. The [screenshot gallery](Screenshots) shows both interfaces.
 
+**[Complete panel and card settings references →](Panel-and-Card-Settings)** explains every visual-editor option, including layout, permissions, colours, status, interactions and features.
+
 ## Install and update frontends
 
 Cards and panels are released independently of the integration. The integration manages their installation and exposes Home Assistant **update entities** for the registered frontends.

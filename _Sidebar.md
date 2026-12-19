@@ -17,6 +17,14 @@
 - [Schedule file actions](Schedules)
 - [Screenshot gallery](Screenshots)
 
+**Panel and card settings**
+
+- [Settings overview](Panel-and-Card-Settings)
+- [Controls settings](Controls-Settings)
+- [Schedules settings](Schedule-Settings)
+- [Zigbee settings](Zigbee-Settings)
+- [Thermostat settings](Thermostat-Settings)
+
 **Integration options**
 
 - [Options overview](Configuration-Options)

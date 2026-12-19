@@ -48,14 +48,14 @@ Select a section header to expand or collapse it. The panel remembers collapsed 
 
 ### Live controls
 
-| Control | Effect |
+| Control name | Description |
 | --- | --- |
-| On/off button | Change the corresponding switch/light |
-| Open / Stop / Close | Operate a supported cover |
-| Run | Execute the selected button action |
-| Option list | Change a select entity's option |
-| Slider | Change the corresponding number entity |
-| Details | Open native More Info |
+| **On/off button** | Change the corresponding switch/light |
+| **Open / Stop / Close** | Operate a supported cover |
+| **Run** | Execute the selected button action |
+| **Option list** | Change a select entity's option |
+| **Slider** | Change the corresponding number entity |
+| **Details** | Open native More Info |
 
 These controls apply immediately; there is no page-wide Save button. For example, **Run** beside Boost all heating is an action, while selecting the row for details is an inspection step. Check the resulting state or any error shown after using a control.
 
@@ -73,6 +73,26 @@ These controls apply immediately; there is no page-wide Save button. For example
 **Show entity IDs** adds identifiers below names when you need them for troubleshooting or automations. Hiding an entity here only removes it from this panel; it does not disable or delete it in Home Assistant.
 
 Saved layout and visibility settings belong to the selected hub and are shared across browsers. Expanded/collapsed sections are browser-local convenience preferences. The responsive layout uses the screen width to choose its column count.
+
+## All Hub panel settings
+
+The settings screenshot above shows the complete editor, with a group expanded. These are all of its options:
+
+**Admin only** refers to configuration: **Yes** = administrator; **Panel** = administrator for panels, dashboard editor for cards; **Editor** = dashboard edit access; **No** = no extra admin restriction. Viewing and device permissions are separate.
+
+| Option name | Card | Panel | Admin only | Description |
+| --- | :---: | :---: | :---: | --- |
+| **Hub tabs** | No | Yes | No | When several hubs exist, choose the hub whose draft you are editing. Each hub has separate settings; Save submits the hub drafts together. |
+| **Show entity IDs** | No | Yes | Yes | Add the full entity ID below each name. Off by default. Useful when finding entities for automations or troubleshooting. |
+| **Section layout** | No | Yes | Yes | **Left to right, then top to bottom:** Fill the responsive columns across first, keeping the layout compact. **Top to bottom, then left to right:** Keep consecutive sections together in vertical columns. The panel chooses 1–4 columns from the available width. |
+| **History charts** | No | Yes | Yes | Show or hide the complete 24-hour chart section. It does not enable/disable history recording. |
+| **Section visibility switches** | No | Yes | Yes | Show/hide each discovered entity group. A disabled group stays hidden even if its individual entities remain checked. |
+| **Section drag handles** | No | Yes | Yes | Change section order. Temporarily absent groups retain their position and return when matching entities are discovered. |
+| **Expand group** | No | Yes | No | Reveal its individual entity checkboxes in the editor. This alone changes no live setting. |
+| **Entity checkboxes** | No | Yes | Yes | Include/exclude each entity from its enabled group. These do not disable or delete entities in Home Assistant. |
+| **Save / Cancel** | No | Yes | Yes | Save the layout/visibility drafts to the integration, or discard them. Collapsing sections in the live panel remains a separate browser-local preference. |
+
+Hub has no standalone dashboard card. [Shared panel header, import/export and tab settings](Panel-and-Card-Settings#shared-wiser-panel-header).
 
 ## Download diagnostics
 

@@ -15,6 +15,12 @@ The menus save assignments for the selected Wiser hub. Saving non-empty assignme
 
 ## External climate devices
 
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
+| --- | --- |
+| **Room climate selector** | For each Wiser room, select compatible external climate entities from its matching Home Assistant area. One or more climates can be assigned; clear the selection and submit to remove them. |
+
 ![Wiser room rows with assigned external climate entities and Add entity controls](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-external-climates.png)
 
 Each row is a Wiser room. Its selector lists compatible external climates from the **Home Assistant area with the same name as that Wiser room**.
@@ -45,6 +51,10 @@ The screenshot uses an eligible test room with no sensor selected. Its values sh
 
 ### Select the sensor
 
+| Option name | Description |
+| --- | --- |
+| **Room temperature-sensor selector** | For each eligible TRV-only room, select one compatible external temperature sensor. A sensor can be assigned to only one room; clear the selection and submit to remove it. |
+
 1. Put a non-Wiser temperature sensor in the Home Assistant area whose name matches the Wiser room.
 2. Open **Temperature sensor feedback** and select it in the room's row.
 3. Configure the shared feedback settings below.
@@ -56,15 +66,15 @@ Each room accepts one sensor. A sensor cannot be assigned to multiple rooms. If 
 
 These settings are shared by feedback rooms on the selected hub.
 
-| Option | Default | What it does |
-| --- | --- | --- |
-| Temperature tolerance | 0.5°C | Start feedback only when the external reading is more than this far below the scheduled target. |
-| Boost duration | 60 minutes | How long each feedback-created boost can run. |
-| Boost calculation | Proportional to temperature shortfall | Choose a fixed increase or calculate one from scheduled target minus measured temperature. |
-| Fixed boost amount | 1°C | Target increase used by Fixed calculation. Shown when that mode is selected. |
-| Proportional multiplier | 1.5 | Multiply the measured temperature shortfall by this factor. Shown in proportional mode. |
-| Maximum boost amount | 5°C | Cap the increase calculated in proportional mode. |
-| Sensor stale timeout | 30 minutes | Ignore the sensor and stop feedback control if it has not reported within this time. |
+| Option name | Description |
+| --- | --- |
+| **Temperature tolerance** | **Default:** 0.5°C Start feedback only when the external reading is more than this far below the scheduled target. |
+| **Boost duration** | **Default:** 60 minutes How long each feedback-created boost can run. |
+| **Boost calculation** | **Default:** Proportional to temperature shortfall Choose a fixed increase or calculate one from scheduled target minus measured temperature. |
+| **Fixed boost amount** | **Default:** 1°C Target increase used by Fixed calculation. Shown when that mode is selected. |
+| **Proportional multiplier** | **Default:** 1.5 Multiply the measured temperature shortfall by this factor. Shown in proportional mode. |
+| **Maximum boost amount** | **Default:** 5°C Cap the increase calculated in proportional mode. |
+| **Sensor stale timeout** | **Default:** 30 minutes Ignore the sensor and stop feedback control if it has not reported within this time. |
 
 The form accepts tolerance 0–5°C, boost duration 10–180 minutes, and stale timeout 5–180 minutes. Fixed boost, multiplier and proportional cap accept 0.5–5. These are validation ranges, not suggested settings.
 

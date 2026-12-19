@@ -10,6 +10,12 @@ Open **Configure → OpenTherm** on a compatible hub/boiler. The menu offers **C
 
 ## Command retries
 
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
+| --- | --- |
+| **Command retries** | Number of additional write-confirmation attempts: **0–5**, default **1**. Zero retains the initial attempt and disables additional retries. |
+
 ![Command retries form selecting the number of additional attempts](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-retries.png)
 
 Choose how many **additional attempts** are allowed when the reported OpenTherm setpoint does not match a write. The allowed range is **0–5**, with a default of **1**. The screenshot shows this installation's saved value of 2, not the default.
@@ -28,12 +34,12 @@ This optional controller sets the boiler's **domestic-hot-water temperature thro
 
 ![OpenTherm hot-water control form with manual temperature, optional sensor and presets](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-hot-water.png)
 
-| Option | What it does |
+| Option name | Description |
 | --- | --- |
-| Enable hot-water control | Expose the integration's OpenTherm hot-water control and its Home Assistant-managed schedule. Default off. |
-| Manual temperature | Target used in Manual mode; default 45°C, limited/clamped to the boiler's reported range. |
-| Optional external temperature sensor | Reading used for current water temperature. If unavailable, use OpenTherm temperature data. It is a current-temperature source, not the requested target. |
-| Presets | Edit named temperature settings and optional timed overrides. |
+| **Enable hot-water control** | Expose the integration's OpenTherm hot-water control and its Home Assistant-managed schedule. Default off. |
+| **Manual temperature** | Target used in Manual mode; default 45°C, limited/clamped to the boiler's reported range. |
+| **Optional external temperature sensor** | Reading used for current water temperature. If unavailable, use OpenTherm temperature data. It is a current-temperature source, not the requested target. |
+| **Presets** | Edit named temperature settings and optional timed overrides. |
 
 The screenshot's sensor and temperatures are examples from one installation, not prescribed boiler or tank settings.
 
@@ -63,12 +69,12 @@ The preset editor and list are intermediate drafts. Their Save/Apply buttons do 
 
 ![Single hot-water preset editor with name, icon, temperature and duration](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/options-opentherm-preset-edit.png)
 
-| Preset field | What it does |
+| Option name | Description |
 | --- | --- |
-| Name | Unique display name; reserved mode names Off, Manual, Auto and Custom cannot be used. |
-| Icon | Optional icon used for the preset's presentation. |
-| Temperature | Requested water temperature, within the boiler's reported limits. |
-| Duration | Minutes for a timed override. **0** is a temperature preset without a timer; positive values create timed presets. Accepted range 0–999 minutes. |
+| **Name** | Unique display name; reserved mode names Off, Manual, Auto and Custom cannot be used. |
+| **Icon** | Optional icon used for the preset's presentation. |
+| **Temperature** | Requested water temperature, within the boiler's reported limits. |
+| **Duration** | Minutes for a timed override. **0** is a temperature preset without a timer; positive values create timed presets. Accepted range 0–999 minutes. |
 
 The normal limit is **10 presets**. Existing larger saved lists can be retained for compatibility. When enabled setups have no timed presets, the integration adds editable **15-, 30- and 45-minute** defaults. Their temperatures are constrained by the boiler's reported range.
 

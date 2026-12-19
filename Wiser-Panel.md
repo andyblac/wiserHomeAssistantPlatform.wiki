@@ -75,6 +75,8 @@ On compatible equipment, administrators can configure power thresholds and durat
 
 ## Make the panel your own
 
+**[Every panel and card setting, explained with screenshots →](Panel-and-Card-Settings)**.
+
 Administrators can open the selected tab's **Settings** to adjust its supported layout and visibility options. Card settings and panel settings are independent.
 
 On desktop, the shared header's **Download** and **Add file** buttons export and import panel settings as JSON. Import previews the available settings and lets you choose installed panels, tab order and titles to restore. Settings for a panel that is not installed cannot be selected. This transfers the panel's presentation settings; it is not a hub backup or a schedule export.

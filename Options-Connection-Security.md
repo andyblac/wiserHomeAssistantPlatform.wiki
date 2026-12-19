@@ -8,10 +8,12 @@ The fingerprint field is blank in this screenshot for illustration. Use your hub
 
 ## What each option does
 
-| Option | Effect |
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
 | --- | --- |
-| Require verified HTTPS | Start the authenticated connection using HTTPS and verify the hub's certificate. A verification failure stops the connection rather than falling back to an unverified connection. |
-| SHA-256 certificate fingerprint | Trust the specific hub certificate with this fingerprint. For a self-signed certificate, obtain and enter its trusted fingerprint. Leave blank when the certificate is trusted by Home Assistant's system trust store and matches the configured address/hostname. |
+| **Require verified HTTPS** | Start the authenticated connection using HTTPS and verify the hub's certificate. A verification failure stops the connection rather than falling back to an unverified connection. |
+| **SHA-256 certificate fingerprint** | Trust the specific hub certificate with this fingerprint. For a self-signed certificate, obtain and enter its trusted fingerprint. Leave blank when the certificate is trusted by Home Assistant's system trust store and matches the configured address/hostname. |
 
 HTTPS encrypts the local traffic, including the hub secret used for authentication. Verification checks that the connection is to the intended hub. The certificate fingerprint identifies a public certificate; it is separate from the hub secret and from a Home Assistant access token.
 

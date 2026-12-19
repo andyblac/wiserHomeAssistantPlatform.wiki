@@ -56,10 +56,11 @@ Select **Magnifying glass** for a lens that follows a mouse or pen without chang
 
 ## Change the layout and appearance
 
-Open the shared header's **Settings** cog as an administrator.
+Open the shared header's **Settings** cog as an administrator. **[Every Zigbee panel and card setting explained →](Zigbee-Settings)** includes Title, Map height, battery readings, the detailed view and devices/connections list as well as the map layout controls below.
 
 ![Zigbee panel settings for orientation, area grouping, status colours, theme and detail display](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/panel-zigbee-settings.png)
 
+- **Title:** set a custom map heading.
 - **Network view:** choose Horizontal, Vertical or Pie.
 - **Group:** choose None or Home Assistant Area.
 - **Link status:** colour Links, Icons, Both or None.
@@ -69,6 +70,7 @@ Open the shared header's **Settings** cog as an administrator.
 - **Show battery levels:** display available battery information in builds supporting it.
 - **Auto refresh:** follow integration updates.
 - **Show detailed view:** include the title, counts and optional devices/connections list.
+- **Show all devices & connections:** offer the expandable list; requires Show detailed view.
 
 Choose **Save** to store the preferences or **Cancel** to discard the draft. Area grouping uses your Home Assistant areas. The panel fits its available screen space; fixed map height is a dashboard-card option.
 

@@ -50,7 +50,7 @@ With Wiser climate controls enabled, the native Thermostat card editor now inclu
 
 ![Thermostat appearance editor with glow intensity and humidity options](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/thermostat-appearance-editor.png)
 
-These are per-card preferences; they do not change More Info or the room's operation. Use the glow option for intensity and the theme variable `radial-glow-color` for colour. You can keep Wiser climate controls enabled for both. [Full options and YAML example](Dashboard-Guide#thermostat-appearance-options).
+These are per-card preferences; they do not change More Info or the room's operation. Use the glow option for intensity and the theme variable `radial-glow-color` for colour. You can keep Wiser climate controls enabled for both. [Full options and YAML example](Thermostat-Settings#appearance-options).
 
 ## Theme Wiser climate controls
 

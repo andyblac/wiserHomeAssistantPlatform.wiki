@@ -6,6 +6,12 @@ Open **Configure → Tariffs** to set a currency label for the selected hub's ta
 
 ## Currency override
 
+Administrator access is required to change these integration settings through **Configure**. Viewing the resulting entities follows Home Assistant’s normal permissions.
+
+| Option name | Description |
+| --- | --- |
+| **Currency override** | Leave blank to use Home Assistant’s currency, or enter the hub’s three-letter code. Changes labels only; no price conversion. |
+
 | Value | Effect |
 | --- | --- |
 | Blank | Use the currency configured in Home Assistant's general settings. |

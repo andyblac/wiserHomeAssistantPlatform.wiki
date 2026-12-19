@@ -10,7 +10,7 @@ Control your heating, manage schedules and explore your Wiser system from Home A
 | --- | --- |
 | Set up Wiser for the first time | [Installation](Installation), then [your first steps](Getting-Started) |
 | Find your rooms, schedules and hub | [Tour the Wiser panel](Wiser-Panel) |
-| Add Wiser to your own dashboard | [Dashboard guide](Dashboard-Guide) |
+| Add Wiser to your own dashboard | [Dashboard guide](Dashboard-Guide) · [All panel/card settings](Panel-and-Card-Settings) |
 | Change when a room heats | [Schedules panel guide](Schedules-Panel) |
 | Use Passive Mode or another temperature sensor | [Built-in automations](In-Built-Automations) |
 | Set up boiler hot water or readings | [OpenTherm](OpenTherm) |
