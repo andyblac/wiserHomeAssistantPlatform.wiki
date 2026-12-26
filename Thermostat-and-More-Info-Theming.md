@@ -14,11 +14,11 @@ Go to **Settings → Devices & services → Drayton Wiser Integration for Home A
 
 **Disable Use Wiser climate controls before applying your own replacement thermostat/More Info styling.** This setting applies to rooms belonging to that hub and affects both surfaces. Remove the old card-mod thermostat overrides when switching back to Wiser controls, so the two sets of styles do not overlap.
 
-Wiser climate controls require **Home Assistant 2026.7 or later**. They are enabled by default from **Wiser 4.2.0b5**, unless the hub already has a saved preference. These are enhancements to native controls; you still add a normal `type: thermostat` card.
+Wiser climate controls require **Home Assistant 2026.7 or later**. They are enabled by default from **Wiser 4.2.0**, unless the hub already has a saved preference. These are enhancements to native controls; you still add a normal `type: thermostat` card.
 
 ## The four views
 
-These high-resolution captures show the current interface on Home Assistant 2026.12.2 with Wiser 4.2.0b5. Click an image to view it at full size. All four examples show the **same Lounge room**, in Auto with Passive Mode's Temperature limiter strategy, using the same theme and unchanged 18–22 °C targets. The Wiser examples have been refreshed for the humidity display update; measured temperature and humidity can differ between captures. Only **Use Wiser climate controls** was toggled for the comparison, then restored to enabled. The two targets come from that room's Passive Mode configuration, rather than from the theme.
+These high-resolution captures show the interface covered by this guide on Home Assistant 2026.12.2. Click an image to view it at full size. All four examples show the **same Lounge room**, in Auto with Passive Mode's Temperature limiter strategy, using the same theme and unchanged 18–22 °C targets. The Wiser examples have been refreshed for the humidity display update; measured temperature and humidity can differ between captures. Only **Use Wiser climate controls** was toggled for the comparison, then restored to enabled. The two targets come from that room's Passive Mode configuration, rather than from the theme.
 
 ### Standard Thermostat card
 
@@ -163,4 +163,4 @@ The previous HA 2024.1 recipe has been retired: its shadow-DOM selectors and tex
 - Remove old thermostat card-mod overrides when using Wiser's built-in styling.
 - Check the room state: Passive Mode colours require Passive Mode with Auto or Heat; demand highlights require demand above zero.
 
-Variable names and fallbacks above were checked against the bundled `wiser-climate-controls.js` in Wiser 4.2.0b5. The four screenshots show the live controls; the sample theme palettes are configuration examples rather than additional screenshot variants.
+Variable names and fallbacks above were checked against the integration’s bundled `wiser-climate-controls.js`. The four screenshots show the live controls; the sample theme palettes are configuration examples rather than additional screenshot variants.

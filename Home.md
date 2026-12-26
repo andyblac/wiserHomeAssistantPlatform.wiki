@@ -26,7 +26,7 @@ Read the how-to guides for [Controls](Controls-Panel), [Schedules](Schedules-Pan
 
 ## Versions and updates
 
-These guides describe the current **4.x integration**, including **4.2.0b5**, and the independently updated cards and panels. From 4.2.0b5, **Home Assistant 2026.7 or later** is required. Earlier 4.x releases declare Home Assistant 2025.5 as their minimum; native Wiser climate controls require 2026.7 or later.
+These guides cover **Wiser 4.2.0** and the independently updated cards and panels. From 4.2.0, **Home Assistant 2026.7 or later** is required. Earlier 4.x releases declare Home Assistant 2025.5 as their minimum; native Wiser climate controls require 2026.7 or later.
 
 Screenshots show one example installation. Panel titles, tab order, colours and available controls can differ in your setup. In particular, the example heating rooms use Passive Mode with paired temperature limits. A normal heating room shows a single target.
 

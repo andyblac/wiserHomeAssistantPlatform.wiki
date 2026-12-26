@@ -19,7 +19,7 @@ Add Home Assistant's **Thermostat** card and select a Wiser **room heating** cli
 
 ![Three native Thermostat cards with Wiser styling, room demand and Passive Mode target limits](https://raw.githubusercontent.com/wiki/andyblac/wiserHomeAssistantPlatform/images/dashboard-thermostats.png)
 
-On Home Assistant 2026.7 or later, **Use Wiser climate controls** adds room demand, Passive Mode styling and boost countdowns to supported native Thermostat cards and More Info. It is enabled by default from Wiser 4.2.0b5 for hubs without a saved preference. The Thermostat editor also offers Bottom and responsive Inline control layouts.
+On Home Assistant 2026.7 or later, **Use Wiser climate controls** adds room demand, Passive Mode styling and boost countdowns to supported native Thermostat cards and More Info. It is enabled by default from Wiser 4.2.0 for hubs without a saved preference. The Thermostat editor also offers Bottom and responsive Inline control layouts.
 
 ```yaml
 type: thermostat

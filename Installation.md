@@ -4,7 +4,7 @@ Set up your hub in the Wiser app first, then add it to Home Assistant using the 
 
 ## Before you start
 
-Starting with Wiser 4.2.0b5, the integration requires **Home Assistant 2026.7 or later**. Earlier 4.x releases declare Home Assistant 2025.5 as their minimum. Use the Python version required by your Home Assistant release.
+Starting with Wiser 4.2.0, the integration requires **Home Assistant 2026.7 or later**. Earlier 4.x releases declare Home Assistant 2025.5 as their minimum. Use the Python version required by your Home Assistant release.
 
 Finish the initial hub and room setup in the Wiser app before adding the integration. You can add more Wiser devices later.
 
@@ -14,7 +14,7 @@ Finish the initial hub and room setup in the Wiser app before adding the integra
 2. Download the integration and restart Home Assistant.
 3. Complete the initial configuration below.
 
-Select prereleases in HACS only if you want to test a beta. Check the release notes and minimum Home Assistant version before upgrading.
+Install the released version from HACS. Check the release notes and minimum Home Assistant version before upgrading.
 
 
 If you need to install HACS first, follow the [HACS documentation](https://hacs.xyz/).

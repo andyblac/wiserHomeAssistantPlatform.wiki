@@ -35,7 +35,7 @@ Check the integration's error and Home Assistant logs before restarting services
 
 ## The thermostat looks different from the screenshots
 
-Check **Use Wiser climate controls** in the hub's UI options and that Home Assistant is 2026.7 or later. It is enabled by default from Wiser 4.2.0b5 unless you already saved a preference. Select a Wiser room heating entity for room control.
+Check **Use Wiser climate controls** in the hub's UI options and that Home Assistant is 2026.7 or later. It is enabled by default from Wiser 4.2.0 unless you already saved a preference. Select a Wiser room heating entity for room control.
 
 The example screenshots use a dark theme and Passive Mode's Temperature limiter strategy, so they show two limits. An ordinary heating room has one target. A boost countdown appears during a supported active boost, not all the time.
 

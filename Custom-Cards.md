@@ -55,7 +55,7 @@ Existing `custom:wiser-rooms-card` configurations are supported by the Controls 
 
 ## Native Wiser climate controls
 
-On Home Assistant 2026.7 or later, **Use Wiser climate controls** under **UI options** adds room demand, Passive Mode colours and boost countdowns to native Thermostat cards and More Info. From Wiser 4.2.0b5 it is enabled by default unless a hub has a saved preference. Turn it off per hub if you prefer the standard presentation.
+On Home Assistant 2026.7 or later, **Use Wiser climate controls** under **UI options** adds room demand, Passive Mode colours and boost countdowns to native Thermostat cards and More Info. From Wiser 4.2.0 it is enabled by default unless a hub has a saved preference. Turn it off per hub if you prefer the standard presentation.
 
 Use the native Thermostat card editor for per-card **Off / Low / High** heating glow, **Show humidity**, and Bottom/Inline feature placement when Wiser climate controls are enabled. These options are independent of the Wiser Controls Card's Content settings.
 

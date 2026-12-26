@@ -1,6 +1,6 @@
 # Wiki screenshots
 
-Captured on 18 December 2026 from a real Home Assistant 2026.12.2 installation with Wiser integration 4.2.0b5. Frontend cards and panels use independent releases; the images document the interfaces visible on the capture date rather than promising the same layout in every release.
+Captured on 18 December 2026 from a real Home Assistant 2026.12.2 installation while preparing this wiki for Wiser 4.2.0. Frontend cards and panels use independent releases; the images document the interfaces visible on the capture date rather than promising the same layout in every release.
 
 - `panel-*`: all five Wiser sidebar panels, plus a room's weekly schedule.
 - `dashboard-*`: four views created in the dedicated `wiser-wiki` dashboard.
@@ -20,8 +20,8 @@ The `options-*` images show the Configure forms, including capability-dependent 
 
 ## Thermostat and Controls appearance editors
 
-`thermostat-appearance-editor.png` shows the native Thermostat editor with Wiser climate controls 1.7.3-dev.14: per-card glow intensity and humidity. `controls-card-content-editor.png`, `controls-panel-settings.png` and `controls-panel-content-editor.png` show Wiser Controls 1.0.6-beta.4-dev.1, including separate temperature visibility/focus controls and glow intensity. The forms were inspected and cancelled without saving settings or operating devices. The existing card and panel overview examples are retained because their visual presentation is unchanged by these editor updates.
+`thermostat-appearance-editor.png` shows the native Thermostat editor with Wiser climate controls: per-card glow intensity and humidity. `controls-card-content-editor.png`, `controls-panel-settings.png` and `controls-panel-content-editor.png` show Wiser Controls, including separate temperature visibility/focus controls and glow intensity. The forms were inspected and cancelled without saving settings or operating devices. The existing card and panel overview examples are retained because their visual presentation is unchanged by these editor updates.
 
 ## Complete settings-editor references
 
-`controls-card-general.png`, `controls-secondary.png`, `controls-interactions.png` and `controls-features.png` extend the Controls reference to every editor section. `schedule-panel-settings.png` and `schedule-card-settings-all.png` show all Schedules settings, including conditional Overview Details and card-only appearance. `zigbee-panel-settings-all.png` and `zigbee-card-settings-all.png` show every Zigbee field, including battery levels, the conditional devices/connections list and card-only hub/height. Captured with Controls 1.0.6-beta.4-dev.1, Schedule 2.1.11-beta.3-dev.3 and Zigbee 3.0.13-beta.2. Editor drafts were cancelled; no configuration or device actions were saved for these captures. The existing Hub and Notifications settings captures already show their complete settings forms.
+`controls-card-general.png`, `controls-secondary.png`, `controls-interactions.png` and `controls-features.png` extend the Controls reference to every editor section. `schedule-panel-settings.png` and `schedule-card-settings-all.png` show all Schedules settings, including conditional Overview Details and card-only appearance. `zigbee-panel-settings-all.png` and `zigbee-card-settings-all.png` show every Zigbee field, including battery levels, the conditional devices/connections list and card-only hub/height. Editor drafts were cancelled; no configuration or device actions were saved for these captures. The existing Hub and Notifications settings captures already show their complete settings forms.

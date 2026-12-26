@@ -13,7 +13,7 @@ Administrator access is required to change these integration settings through **
 | **Legacy naming** | Include Wiser room names in device names. Existing saved preferences are retained; see the naming and entity-ID notes below. |
 | **Show Wiser in sidebar** | Include this hub in the unified sidebar panels. Default on. |
 | **Load dashboard cards** | Register shared Wiser dashboard resources. Default on. With multiple hubs, any enabled active hub enables loading. |
-| **Use Wiser climate controls** | Add Wiser enhancements to native Thermostat cards and More Info. Enabled by default from 4.2.0b5 when no preference is saved. |
+| **Use Wiser climate controls** | Add Wiser enhancements to native Thermostat cards and More Info. Enabled by default from 4.2.0 when no preference is saved. |
 | **Pre-cache resource images** | Download shared product artwork in advance. Default off. With multiple hubs, any enabled hub enables pre-caching. |
 
 ## Legacy naming
@@ -44,7 +44,7 @@ The panels remain available independently. Reload the browser after changing thi
 
 ## Use Wiser climate controls
 
-Add Wiser demand, Passive Mode colours and supported boost countdowns to native room Thermostat cards and climate More Info. Available on Home Assistant 2026.7 or later; enabled by default from Wiser 4.2.0b5 for hubs without a saved preference.
+Add Wiser demand, Passive Mode colours and supported boost countdowns to native room Thermostat cards and climate More Info. Available on Home Assistant 2026.7 or later; enabled by default from Wiser 4.2.0 for hubs without a saved preference.
 
 This preserves Home Assistant's native temperature handling, dialogs, history and settings. Turning it off changes the presentation for this hub; it does not disable Passive Mode or stop the room climate entities.
 

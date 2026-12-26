@@ -24,7 +24,7 @@ Available entities depend on hub model, region, firmware and connected devices. 
 - Current temperature, target temperature and demand sensors where available, with long-term statistics.
 - Window detection and room/device controls where supported.
 - Optional [Passive Mode and External Room Control](In-Built-Automations), including external temperature feedback and scheduled control strategies and limits.
-- Wiser styling and controls for native Thermostat cards and More Info on Home Assistant 2026.7 or later, enabled by default from Wiser 4.2.0b5 for hubs without a saved preference.
+- Wiser styling and controls for native Thermostat cards and More Info on Home Assistant 2026.7 or later, enabled by default from Wiser 4.2.0 for hubs without a saved preference.
 - Optional current schedule temperature sensors for selected rooms without heating control.
 
 Room climate entities expose `percentage_demand` on all systems. The `demand_type` attribute is available only when OpenTherm is enabled.
